@@ -44,7 +44,8 @@ CourseProject/
 ├── assets/
 │   └── icons/icon.svg        # 项目图标
 ├── docs/
-│   └── paper.pdf             # 课程论文（PDF 存档）
+│   ├── paper.pdf             # 课程论文（PDF 存档）
+│   └── slides.pdf            # 答辩演示（PDF 导出）
 ├── tests/                    # 核心实现的独立校验（不依赖 Qt）
 │   ├── maze_probe.cpp        # 调用真实 core 的 JSON 探针
 │   ├── test_maze.py          # Python 独立 BFS 校验
