@@ -140,7 +140,10 @@ tests/run_tests.sh --quick  # 100 个种子
 
 ## 团队成员
 
-- Adam-Miao
-- krishuang08
-- 马一丁 (Martin Ma)
-- katmian
+- 苗晧宇
+- 黄子锟
+- 张浩然
+- 马一丁
+- 施雨轩
+
+仓库协作账号：[@Adam-Miao](https://github.com/Adam-Miao)、[@krishuang08](https://github.com/krishuang08)、[@MartinMYD](https://github.com/MartinMYD)、[@katmian](https://github.com/katmian)
