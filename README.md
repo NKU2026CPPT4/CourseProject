@@ -36,7 +36,3 @@ CourseProject/
 ```
 
 ---
-
-## TODO
-
-- UI 部分: 控制部分、控制事件处理
