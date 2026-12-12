@@ -61,3 +61,5 @@ desktop.ini
 logs/
 tmp/
 temp/
+# ===== 独立校验构建产物 =====
+build-tests/
