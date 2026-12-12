@@ -68,15 +68,12 @@ CourseProject/
 
 ## 架构设计
 
-项目采用**算法与界面分离**的分层设计：
+项目采用**算法与界面分离**的分层设计，依赖方向只有 `ui → core`，`core` 完全不知道 `ui` 的存在：
 
-```text
-┌──────────────────────────────┐
-│  ui 层（MainWindow/MazeWidget）│  Qt Widgets，QPainter 绘制，QTimer 动画
-├──────────────────────────────┤
-│  core 层（Generator/PathFinder）│ 纯 C++ 算法，可独立编译与单元测试
-└──────────────────────────────┘
-```
+| 层级 | 主要类型 | 技术栈 | 职责 |
+| --- | --- | --- | --- |
+| **ui 层** | `MainWindow`、`MazeWidget` | Qt Widgets、`QPainter`、`QTimer` | 窗口、工具栏与状态栏；按帧重绘迷宫；回放生成与寻路动画；接收鼠标点击 |
+| **core 层** | `MazeMap`、`Step`、`Generator`、`PathFinder`、`DFSGenerator`、`AStarSolver` | 纯 C++20 标准库，不链接 Qt | 迷宫数据模型；随机化 DFS 生成；A\* 求解；用步骤序列描述过程，可脱离界面单独编译与校验（`tests/`） |
 
 一次完整流程的数据流：
 
